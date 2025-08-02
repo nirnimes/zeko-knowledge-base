@@ -1,216 +1,79 @@
-# Zeko Knowledge Base - AI Self-Learning Intelligence System
+# Zeko Knowledge Base
 
-## 🚀 Overview
+## Strategic Vision: Architecting the Future of Zeko AI
 
-Zeko Knowledge Base is a comprehensive AI self-learning intelligence system that implements advanced pattern recognition, knowledge graph construction, and decision-making capabilities. The system is designed to process pipeline data, extract insights, and continuously learn from feedback.
+This repository contains the complete strategic blueprint for transforming Zeko from a recruitment automation platform into a self-improving, agentic intelligence system. Our vision is to build the world's first truly intelligent hiring platform that learns, adapts, and delivers confidence through transparent, auditable processes.
 
-## 📁 Project Structure
+## 🎯 Core Vision
 
-```
-zeko-knowledge-base/
-├── 01-strategic-foundation/          # Strategic planning and foundation
-├── 02-architecture-blueprint/         # System architecture and blueprints
-├── zeko-ai-mvp/                      # Core MVP implementation
-│   ├── src/intelligence_loop/        # Core intelligence components
-│   ├── frontend/                     # Web-based testing interface
-│   ├── test_data/                    # Test datasets
-│   └── requirements.txt              # Python dependencies
-└── zeko-pipeline-intelligence/       # Advanced pipeline intelligence system
-    ├── src/                          # Source code modules
-    │   ├── data_ingestion/          # Data processing and validation
-    │   ├── knowledge_graph/          # Graphiti integration
-    │   ├── pattern_recognition/      # 7 types of pattern analysis
-    │   ├── insights/                 # AI insights generation
-    │   ├── monitoring/               # System monitoring
-    │   └── utils/                    # Utility functions
-    ├── tests/                        # Test suites
-    └── data/                         # Data storage
-```
+**The Master Innovator's Blueprint**: We are building a system modeled on how the great innovators solved problems—by understanding fundamental principles and then building robust systems to master them.
 
-## 🎯 Key Features
+### The Three Pillars
 
-### 1. **Intelligence Loop MVP** (`zeko-ai-mvp/`)
-- **Self-learning intelligence loop** with feedback mechanisms
-- **Web-based frontend** for real-time testing and visualization
-- **Knowledge graph integration** with Graphiti
-- **Pattern recognition** across multiple data types
-- **Decision-making engine** with confidence scoring
+1. **The Loop** (Ford's Assembly Line): Our core operational process that transforms raw candidate data into validated intelligence
+2. **The Brain** (Da Vinci's Notebook): Our Unified Knowledge Ecosystem powered by a Federated Knowledge Graph
+3. **The Wind Tunnel** (Wright Brothers' Workshop): Our dedicated R&D environment for safe, data-driven experimentation
 
-### 2. **Advanced Pipeline Intelligence** (`zeko-pipeline-intelligence/`)
-- **7 Pattern Recognition Modules**:
-  - Structural Relationship Analysis
-  - Causal Inference Detection
-  - Temporal Dynamics Analysis
-  - Anomaly Detection
-  - Hierarchical Decomposition
-  - Association Rules Mining
-  - Graph-Based Analysis
+## 📚 Knowledge Base Structure
 
-- **Real-time Data Processing**:
-  - Incremental data ingestion
-  - Entity and relationship extraction
-  - Deduplication and validation
-  - Performance tracking
+### [Strategic Foundation](./01-strategic-foundation/)
+- First principles and core philosophy
+- Business alignment and value proposition
+- The "Kaizen Loop" and "Intelligence Assembly Line" concepts
 
-- **AI-Powered Insights**:
-  - Google Gemini integration
-  - Statistical validation
-  - Confidence scoring
-  - Continuous learning
+### [Architecture Blueprint](./02-architecture-blueprint/)
+- The Master Innovator's Blueprint
+- Two-Speed Learning System (Reflex Arc + Deliberate Mind)
+- Federated Knowledge Architecture
 
-## 🛠️ Technology Stack
+### [System Design](./03-system-design/)
+- The Loop: Intelligent Assembly Line
+- The Brain: Knowledge Graph Architecture
+- The Wind Tunnel: R&D Environment
 
-### Backend
-- **Python 3.8+**
-- **FastAPI** - Web framework
-- **Uvicorn** - ASGI server
-- **Graphiti** - Knowledge graph
-- **Google Generative AI** - LLM integration
-- **Pandas/NumPy** - Data processing
-- **Scikit-learn** - Machine learning
-- **NetworkX** - Graph analysis
+### [User Experience](./04-user-experience/)
+- Mission Control Interface
+- Agentic Future Vision
+- End-to-End User Journey
 
-### Frontend
-- **HTML5/CSS3** - Modern responsive design
-- **JavaScript** - Interactive components
-- **Chart.js** - Data visualization
-- **Real-time updates** - WebSocket integration
+### [Implementation Roadmap](./05-implementation-roadmap/)
+- 6-Month Plan to January 2026
+- Pragmatic Phasing Strategy
+- Team Structure and Capabilities
 
-## 🚀 Quick Start
+### [Business Strategy](./06-business-strategy/)
+- From Automation to Intelligence
+- Core Value Proposition
+- Competitive Positioning
 
-### Prerequisites
-```bash
-# Python 3.8+ required
-python --version
+## 🚀 Key Principles
 
-# Install dependencies
-pip install -r zeko-ai-mvp/requirements.txt
-pip install -r zeko-pipeline-intelligence/requirements.txt
-```
+### First Principle: Signal-to-Noise Amplification
+Every action within our system must convert raw, ambiguous potential into validated, structured intelligence. We relentlessly amplify the "signal" (true indicators of a great hire) while aggressively eliminating the "noise" (bias, irrelevant data, process friction).
 
-### Running the MVP Frontend
-```bash
-cd zeko-ai-mvp
-python run_mvp.py
-# Visit: http://127.0.0.1:8000
-```
+### The Agentic Future
+We are moving from an era of direct manipulation of software to an era of indirect orchestration of proactive, autonomous AI agents. Users will no longer be operators of a tool; they will be directors of outcomes.
 
-### Running the Advanced System
-```bash
-cd zeko-pipeline-intelligence
-python main.py --test
-```
+### Core Promise: Hiring Confidence
+"We provide Hiring Confidence, delivered through a transparent, intelligent, and continuously improving process."
 
-## 📊 Data Processing Capabilities
+## 🎯 Next Steps
 
-### Supported Data Formats
-- **JSON pipeline data** with nested structures
-- **Applicant information** (skills, experience, demographics)
-- **Interview data** (scheduling, feedback, outcomes)
-- **Temporal data** (timestamps, durations, cycles)
-- **Categorical data** (locations, roles, departments)
+1. **Review the Strategic Foundation** to understand our first principles
+2. **Explore the Architecture Blueprint** to see how we'll build this system
+3. **Examine the Implementation Roadmap** for our 6-month plan
+4. **Dive into the User Experience** to understand the future interface
 
-### Pattern Recognition Types
-1. **Structural Analysis**: Location hierarchies, skill categorizations
-2. **Causal Inference**: Interview performance → hiring decisions
-3. **Temporal Dynamics**: Seasonal patterns, response times
-4. **Anomaly Detection**: Statistical outliers, behavioral anomalies
-5. **Hierarchical Decomposition**: Skill trees, organizational structures
-6. **Association Rules**: Co-occurrence patterns, correlations
-7. **Graph Analysis**: Network structures, community detection
+## 📖 How to Use This Knowledge Base
 
-## 🔧 Configuration
+This repository is designed to be:
+- **Comprehensive**: Every aspect of our strategic vision is documented
+- **Accessible**: Clear navigation and progressive disclosure
+- **Actionable**: Each section includes concrete next steps
+- **Living**: Designed to evolve as our understanding deepens
 
-### Environment Variables
-```bash
-# Google AI Configuration
-GOOGLE_API_KEY=your_google_api_key
-
-# Database Configuration
-NEO4J_URI=bolt://localhost:7687
-NEO4J_USER=neo4j
-NEO4J_PASSWORD=password
-
-# Processing Configuration
-BATCH_SIZE=100
-MAX_WORKERS=4
-```
-
-## 📈 Monitoring & Analytics
-
-### Real-time Metrics
-- **Data ingestion rates**
-- **Entity extraction accuracy**
-- **Pattern recognition confidence**
-- **System performance metrics**
-- **Learning feedback loops**
-
-### Visualization Features
-- **Knowledge graph statistics**
-- **Pattern recognition results**
-- **AI decision insights**
-- **Performance dashboards**
-- **Interactive data exploration**
-
-## 🧪 Testing
-
-### MVP Testing
-```bash
-cd zeko-ai-mvp
-python test_simple.py
-python test_comprehensive_mvp.py
-```
-
-### Advanced System Testing
-```bash
-cd zeko-pipeline-intelligence
-python -m pytest tests/
-```
-
-## 🔒 Security
-
-- **API key management** with environment variables
-- **Input validation** and sanitization
-- **Error handling** with detailed logging
-- **Rate limiting** for API endpoints
-- **Secure data processing** pipelines
-
-## 📚 Documentation
-
-- **Development Guide**: `zeko-ai-mvp/CURSOR_DEVELOPMENT_GUIDE.md`
-- **Quick Reference**: `zeko-ai-mvp/CURSOR_QUICK_REFERENCE.md`
-- **Architecture Blueprint**: `02-architecture-blueprint/README.md`
-- **Strategic Foundation**: `01-strategic-foundation/README.md`
-
-## 🤝 Contributing
-
-1. **Fork the repository**
-2. **Create a feature branch**
-3. **Make your changes**
-4. **Add tests**
-5. **Submit a pull request**
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🆘 Support
-
-For issues and questions:
-1. Check the documentation in each module
-2. Review the test files for usage examples
-3. Check the logs for detailed error information
-
-## 🎯 Roadmap
-
-- [ ] **Enhanced Pattern Recognition**: More sophisticated algorithms
-- [ ] **Real-time Collaboration**: Multi-user support
-- [ ] **Advanced Visualizations**: 3D graph representations
-- [ ] **Mobile Interface**: Responsive mobile app
-- [ ] **API Documentation**: OpenAPI/Swagger integration
-- [ ] **Performance Optimization**: Caching and optimization
-- [ ] **Machine Learning Models**: Custom ML model integration
+Start with the Strategic Foundation and work your way through each section to build a complete understanding of our vision and path forward.
 
 ---
 
-**Built with ❤️ for AI-powered knowledge management and decision intelligence.** 
+*"We are not just building a better recruitment tool. We are architecting the future of how organizations acquire and retain talent through intelligent, self-improving systems."* 

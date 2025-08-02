@@ -25,8 +25,8 @@ MANIFEST
 venv/
 env/
 ENV/
-env.bak/
-venv.bak/
+.venv/
+.env
 
 # IDE
 .vscode/
@@ -35,18 +35,17 @@ venv.bak/
 *.swo
 *~
 
-# OS
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
 # Logs
 *.log
 logs/
+
+# Data files
+*.csv
+*.json
+*.xlsx
+*.xls
+data/
+datasets/
 
 # Environment variables
 .env
@@ -55,14 +54,9 @@ logs/
 .env.test.local
 .env.production.local
 
-# API Keys (security)
-*.key
-api_keys.txt
-
-# Database
-*.db
-*.sqlite
-*.sqlite3
+# OS
+.DS_Store
+Thumbs.db
 
 # Temporary files
 *.tmp
@@ -70,27 +64,56 @@ api_keys.txt
 temp/
 tmp/
 
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# pytest
+# Cache
+.cache/
 .pytest_cache/
 
 # Coverage
-.coverage
 htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
 
 # mypy
 .mypy_cache/
 .dmypy.json
 dmypy.json
 
-# Node.js (if any frontend components)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Pyre type checker
+.pyre/
 
-# Build outputs
-dist/
-build/ 
+# API keys and secrets
+secrets.json
+api_keys.json
+*.key 

@@ -1,0 +1,1 @@
+﻿import google.generativeai as genai; genai.configure(api_key='AIzaSyBHroCnITJOCpjD0VyAM4iyIJt5yAWacE8'); model = genai.GenerativeModel('gemini-pro'); response = model.generate_content('Hello! API test.'); print('✅ Google API works!'); print(response.text)

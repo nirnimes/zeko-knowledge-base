@@ -1,0 +1,65 @@
+# Zeko AI Pipeline Intelligence Rules
+
+## Project Context
+Build a comprehensive hiring pipeline intelligence system using Graphiti knowledge graphs. The system should:
+- Process hiring pipeline data incrementally
+- Extract patterns and relationships automatically
+- Provide actionable insights through RAG system
+- Maintain temporal awareness of all hiring events
+- Implement the seven pattern recognition types specified
+
+## Technical Requirements
+- Use Graphiti for knowledge graph construction
+- Implement incremental data processing
+- Use vector embeddings for pattern storage
+- Follow temporal data modeling principles
+- Ensure all relationships are bi-temporal
+- Implement comprehensive logging
+
+## Code Style
+- Use Python 3.8+ with type hints
+- Implement async/await for I/O operations
+- Use dataclasses for data models
+- Follow functional programming patterns
+- Add comprehensive docstrings
+- Implement error handling with context
+
+## Architecture Principles
+- Single responsibility for each component
+- Clear separation between ingestion, processing, and insights
+- Observable and debuggable processes
+- Graceful degradation when services unavailable
+- Comprehensive monitoring and alerting
+
+## Pattern Recognition Types
+1. Structural relationships (hierarchical patterns, organizational structures)
+2. Causal inference (cause-effect relationships in hiring outcomes)
+3. Temporal dynamics (trends, seasonality, cycles in hiring data)
+4. Anomaly detection (outliers in candidate behavior, interview performance)
+5. Hierarchical decomposition (nested categorization of candidates and requirements)
+6. Association rules mining (co-occurrence patterns in successful hires)
+7. Graph-based analysis (network relationships between entities)
+
+## Data Processing Requirements
+- Handle applicant pipeline data with proper validation
+- Process interview responses with temporal awareness
+- Extract patterns automatically as new data arrives
+- Maintain processing state to avoid duplication
+- Implement comprehensive error handling and logging
+- Support both file-based and API-based data sources
+
+## Knowledge Graph Integration
+- Use Graphiti for episode-based knowledge storage
+- Maintain bi-temporal awareness of all hiring events
+- Implement proper entity extraction and relationship mapping
+- Support querying for insights and analytics
+- Enable pattern discovery and storage
+- Provide RAG-based insight generation
+
+## Monitoring and Alerting
+- Continuous monitoring of new data files
+- Configurable monitoring intervals
+- Proper logging and error reporting
+- Performance tracking and optimization
+- Alerting for processing failures
+- State management for incremental processing 

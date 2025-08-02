@@ -1,0 +1,49 @@
+# Zeko AI Self-Learning Loop MVP Rules
+
+## Project Context
+This is a self-learning intelligence loop MVP for Zeko AI. The system should:
+- Run completely locally without database connections
+- Focus on the learning loop mechanism
+- Use in-memory storage and local files
+- Implement transparent, auditable processes
+- Keep humans in the loop for trust building
+
+## Technical Requirements
+- Use Python 3.8+ with type hints
+- Follow functional programming patterns
+- Implement comprehensive logging
+- Create modular, testable components
+- Use local AI models (no external API dependencies)
+- Store data in local JSON/pickle files
+
+## Code Style
+- Use descriptive variable names
+- Add docstrings to all functions and classes
+- Implement error handling with meaningful messages
+- Create unit tests for all core functions
+- Follow PEP 8 conventions
+
+## Architecture Principles
+- Single responsibility for each component
+- Clear separation between data processing, learning, and decision making
+- Observable and debuggable learning process
+- Graceful degradation when models aren't available
+
+## AI/ML Specific Guidelines
+- Use lightweight models that can run locally
+- Implement model caching and lazy loading
+- Add model fallbacks for when AI is unavailable
+- Log all AI decisions for transparency
+- Focus on explainable AI patterns
+
+## Error Handling
+- Use custom exceptions for domain-specific errors
+- Implement retry logic for transient failures
+- Log errors with context for debugging
+- Provide meaningful error messages to users
+
+## Testing Strategy
+- Unit tests for all core functions
+- Integration tests for the learning loop
+- Mock external dependencies
+- Performance benchmarks for learning speed 

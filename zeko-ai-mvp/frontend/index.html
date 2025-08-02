@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeko AI - Knowledge Base Interface</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Zeko AI - Knowledge Base Interface</h1>
+            <p>Ingest and process structured data into the knowledge graph</p>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <h2>Input Knowledge Base Data</h2>
+                <div class="input-controls">
+                    <label for="data-type">Data Type:</label>
+                    <select id="data-type">
+                        <option value="json">JSON Data</option>
+                        <option value="text">Text Input</option>
+                        <option value="structured">Structured Data</option>
+                    </select>
+                </div>
+                <textarea id="input-data" placeholder="Enter your JSON data here...&#10;&#10;Example:&#10;{&#10;  &quot;company&quot;: &quot;Zeko AI&quot;,&#10;  &quot;departments&quot;: [&#10;    {&#10;      &quot;name&quot;: &quot;Engineering&quot;,&#10;      &quot;roles&quot;: [&quot;Software Engineer&quot;, &quot;Data Scientist&quot;]&#10;    }&#10;  ]&#10;}"></textarea>
+                <div class="button-group">
+                    <button id="process-btn">Process & Ingest Data</button>
+                    <button id="clear-btn">Clear Input</button>
+                    <button id="load-sample-btn">Load Sample Data</button>
+                </div>
+            </section>
+
+            <section class="output-section">
+                <div class="knowledge-graph-output">
+                    <h2>Knowledge Graph Results</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <h3>Data Points</h3>
+                            <div id="data-points-count">-</div>
+                        </div>
+                        <div class="stat-card">
+                            <h3>Entities</h3>
+                            <div id="entities-count">-</div>
+                        </div>
+                        <div class="stat-card">
+                            <h3>Relationships</h3>
+                            <div id="relationships-count">-</div>
+                        </div>
+                    </div>
+                    <div class="knowledge-details">
+                        <div class="entities-preview">
+                            <h3>Sample Entities</h3>
+                            <div id="entities-preview" class="preview-content">
+                                <!-- Entities will be displayed here -->
+                            </div>
+                        </div>
+                        <div class="relationships-preview">
+                            <h3>Sample Relationships</h3>
+                            <div id="relationships-preview" class="preview-content">
+                                <!-- Relationships will be displayed here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="decision-output">
+                    <h2>AI Decision</h2>
+                    <div id="decision-result">
+                        <!-- Decision will be displayed here -->
+                    </div>
+                </div>
+
+                <div class="insights-output">
+                    <h2>Learning Insights</h2>
+                    <div id="insights-result">
+                        <!-- Learning insights will be displayed here -->
+                    </div>
+                </div>
+            </section>
+
+            <section class="feedback-section">
+                <h2>Provide Feedback</h2>
+                <input type="text" id="feedback-text" placeholder="Your feedback on the decision...">
+                <input type="number" id="feedback-rating" min="0" max="1" step="0.1" placeholder="Rating (0.0 - 1.0)">
+                <button id="feedback-btn">Submit Feedback</button>
+            </section>
+        </main>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>

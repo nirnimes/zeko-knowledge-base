@@ -1,0 +1,44 @@
+{
+  "features": {
+    "length": 50,
+    "word_count": 8,
+    "avg_word_length": 5.375,
+    "unique_words": 8,
+    "sentiment_score": 0.0,
+    "complexity_score": 2.125,
+    "topic_keywords": [
+      "john",
+      "smith",
+      "promoted",
+      "lead",
+      "engineer"
+    ],
+    "tfidf_features": [
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611,
+      0.2581988897471611
+    ]
+  },
+  "metadata": {
+    "original_length": 50,
+    "cleaned_length": 48,
+    "language": "english",
+    "has_numbers": true,
+    "has_special_chars": true
+  },
+  "timestamp": "2025-08-02T20:42:48.146738",
+  "data_type": "text",
+  "source": "text_input"
+}

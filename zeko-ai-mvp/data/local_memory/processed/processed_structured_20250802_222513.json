@@ -1,0 +1,28 @@
+{
+  "features": {
+    "message_length": 38,
+    "message_word_count": 4,
+    "message_avg_word_length": 8.75,
+    "message_unique_words": 4,
+    "message_sentiment_score": 0.0,
+    "message_complexity_score": 3.25,
+    "message_topic_keywords": [
+      "applicant",
+      "details",
+      "fetched",
+      "successfully"
+    ],
+    "dict_data_keys": 8
+  },
+  "metadata": {
+    "total_keys": 2,
+    "key_types": {
+      "message": "str",
+      "data": "dict"
+    },
+    "has_nested": true
+  },
+  "timestamp": "2025-08-02T22:25:13.775760",
+  "data_type": "structured",
+  "source": "dict_input"
+}
